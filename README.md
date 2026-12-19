@@ -24,11 +24,11 @@
 
 ## My Latest Blog posts
  <!-- BLOG-POST-LIST:START -->
+- [European Law for .NET Developers: What the AI Act Means for Your .NET Apps](https://dev.to/lovelacecoding/european-law-for-net-developers-what-the-ai-act-means-for-your-net-apps-2h18)
 - [Top-Down or Bottom-Up: How to Explain Code and Tech So People Actually Get It](https://dev.to/lovelacecoding/top-down-or-bottom-up-how-to-explain-code-and-tech-so-people-actually-get-it-1a7n)
 - [European Law for .NET Developers: Your Apps with the European Accessibility Act](https://dev.to/lovelacecoding/european-law-for-net-developers-your-apps-with-the-european-accessibility-act-12on)
 - [European Law for .NET Developers: What the GDPR Means for Your Code](https://dev.to/lovelacecoding/european-law-for-net-developers-what-the-gdpr-means-for-your-code-2hkb)
 - [Emotional Intelligence: The Developer Skill AI Can&#39;t Replace](https://dev.to/lovelacecoding/emotional-intelligence-the-developer-skill-ai-cant-replace-25jn)
-- [SQL Database Projects and AI: A Match Made in Heaven](https://dev.to/lovelacecoding/sql-database-projects-and-ai-a-match-made-in-heaven-4pn2)
 <!-- BLOG-POST-LIST:END -->
  
 
